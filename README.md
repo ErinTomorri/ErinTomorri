@@ -1,4 +1,1 @@
-erintomorri.com
-
-risk taker, road runner https://www.tiktok.com/@jksippin/video/7476658954550938923?lang=en
-
+<a href="https://erintomorri.com"><img src="header.webp" alt="Bagel Ventures" width="100%"></a>
