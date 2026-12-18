@@ -16,8 +16,8 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img src="assets/experience-light.svg" alt="Experience: MTS at Backboard (2026); SWE at 10x (2025); SWE/FTTX at TelMAX (2025); Instructor at Wizrobotics (2023–25); SWE Intern at Venu AI, YC W21 (2024); Info Sec Intern at TSC Security (2024); SWE Intern at COBWEB (2023); Corporate Asset Management Intern at City of Vaughan (2021–22)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-v2-dark.svg"><img src="assets/experience-v2-light.svg" alt="Experience: MTS at Backboard (2026); SWE at 10x (2025); SWE/FTTX at TelMAX (2025); Instructor at Wizrobotics (2023–25); SWE Intern at Venu AI, YC W21 (2024); Info Sec Intern at TSC Security (2024); SWE Intern at COBWEB (2023); Corporate Asset Management Intern at City of Vaughan (2021–22)" width="100%"></picture>
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg"><img src="assets/education-light.svg" alt="Education: B.Eng Computer Engineering, Toronto Metropolitan University" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-v2-dark.svg"><img src="assets/education-v2-light.svg" alt="Education: B.Eng Computer Engineering, Toronto Metropolitan University" width="100%"></picture>
